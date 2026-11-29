@@ -16,11 +16,11 @@ Durante la práctica se trabajó con tres topologías diferentes en GNS3:
 
 Se trabajó con scripts independientes en Python para cada una de las topologías, con la finalidad de automatizar tareas de configuración y consulta de los routers mediante conexiones Telnet.
 
-Los scripts se organizaron dentro de la carpeta `src/practica_06/`, de la siguiente manera:
+Los scripts se organizaron dentro de la carpeta src/practica_06/, de la siguiente manera:
 
-- `topologia_1_routers.py`: destinado a la comunicación y consulta de dos routers.
-- `topologia_2_lan.py`: destinado a realizar operaciones relacionadas con la configuración y consulta de una red LAN.
-- `topologia_3_dos_redes.py`: destinado a consultar la configuración de interfaces y la tabla de enrutamiento del router que conecta dos redes.
+- topologia_1_routers.py: destinado a la comunicación y consulta de dos routers.
+- topologia_2_lan.py: destinado a realizar operaciones relacionadas con la configuración y consulta de una red LAN.
+- topologia_3_dos_redes.py: destinado a consultar la configuración de interfaces y la tabla de enrutamiento del router que conecta dos redes.
 
 Mediante estos scripts se buscó reducir la necesidad de ingresar manualmente los comandos en la consola de cada router y comenzar a realizar estas tareas desde Python.
 
@@ -52,17 +52,9 @@ Finalmente, se preparó un script en Python para conectarse mediante Telnet al r
 
 ## Evidencias
 
-Como evidencia del desarrollo de la práctica se incluirán capturas de pantalla de los siguientes elementos:
-
-- Topología 1 creada en GNS3, mostrando la conexión entre los dos routers.
-- Configuración de las interfaces y nombres de los routers.
-- Pruebas de conectividad mediante ping entre los routers.
-- Prueba de conexión Telnet desde PowerShell.
-- Topología 2 correspondiente a la red LAN.
-- Topología 3 mostrando el router, los switches y las computadoras de ambas redes.
-- Pruebas de ping entre las computadoras de las dos redes.
-- Ejecución de los scripts de Python en la terminal.
-- Resultados de los comandos de consulta ejecutados desde Python.
+Las evidencias se encuentran adjuntas dentro de la carpeta EVIDENCIAS de la practica 6, en esta se incluyen:
+- Imagen de la topologia.
+- Resultados de la automatización. 
 
 ## Problemas y soluciones
 
