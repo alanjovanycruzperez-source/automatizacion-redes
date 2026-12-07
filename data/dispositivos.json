@@ -1,0 +1,66 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "PC1",
+        "tipo": "Computadora",
+        "ip": "10.1.1.1",
+        "mascara": "255.255.255.0",
+        "estado": "Configurado",
+        "topologia": "Topologia 1"
+    },
+    {
+        "id": 2,
+        "nombre": "PC2",
+        "tipo": "Computadora",
+        "ip": "10.1.1.2",
+        "mascara": "255.255.255.0",
+        "estado": "Configurado",
+        "topologia": "Topologia 1"
+    },
+    {
+        "id": 3,
+        "nombre": "R1-GigabitEthernet0/0",
+        "tipo": "Router",
+        "ip": "10.1.1.1",
+        "mascara": "255.255.255.0",
+        "estado": "Configurado",
+        "topologia": "Topologia 2"
+    },
+    {
+        "id": 4,
+        "nombre": "R1-Loopback0",
+        "tipo": "Router",
+        "ip": "1.1.1.1",
+        "mascara": "255.255.255.255",
+        "estado": "Configurado",
+        "topologia": "Topologia 2"
+    },
+    {
+        "id": 5,
+        "nombre": "R2-GigabitEthernet0/0",
+        "tipo": "Router",
+        "ip": "10.1.1.2",
+        "mascara": "255.255.255.0",
+        "estado": "Configurado",
+        "topologia": "Topologia 2"
+    },
+    {
+        "id": 6,
+        "nombre": "R2-Loopback0",
+        "tipo": "Router",
+        "ip": "2.2.2.2",
+        "mascara": "255.255.255.255",
+        "estado": "Configurado",
+        "topologia": "Topologia 2"
+    },
+    {
+        "id": 7,
+        "nombre": "S1-VLAN1",
+        "tipo": "Switch",
+        "ip": "10.1.1.3",
+        "mascara": "255.255.255.0",
+        "estado": "Configurado",
+        "topologia": "Topologia 2"
+    }
+]
