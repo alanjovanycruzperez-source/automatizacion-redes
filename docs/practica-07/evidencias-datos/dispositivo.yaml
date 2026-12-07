@@ -1,0 +1,8 @@
+
+id: 3
+nombre: R1-GigabitEthernet0/0
+tipo: Router
+ip: 10.1.1.1
+mascara: 255.255.255.0
+estado: Configurado
+topologia: Topologia 2

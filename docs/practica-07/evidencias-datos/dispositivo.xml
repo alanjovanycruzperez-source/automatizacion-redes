@@ -1,0 +1,10 @@
+
+<dispositivo>
+    <id>3</id>
+    <nombre>R1-GigabitEthernet0/0</nombre>
+    <tipo>Router</tipo>
+    <ip>10.1.1.1</ip>
+    <mascara>255.255.255.0</mascara>
+    <estado>Configurado</estado>
+    <topologia>Topologia 2</topologia>
+</dispositivo>
